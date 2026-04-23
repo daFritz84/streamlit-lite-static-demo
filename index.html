@@ -1,5 +1,5 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta
@@ -7,14 +7,24 @@
       content="width=device-width, initial-scale=1, shrink-to-fit=no"
     />
     <title>Excel Report Builder</title>
-    https://cdn.jsdelivr.net/npm/@stlite/browser@1.6.1/build/stlite.css
-    https://cdn.jsdelivr.net/npm/@stlite/browser@1.6.1/build/stlite.jsscript>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.7.2/build/stlite.css"
+    />
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/@stlite/browser@1.7.2/build/stlite.js"
+    ></script>
+
     <style>
-      html, body {
+      html,
+      body {
         margin: 0;
         padding: 0;
         background: #f7f7f9;
       }
+
       streamlit-app {
         display: block;
         min-height: 100vh;
@@ -22,7 +32,7 @@
     </style>
   </head>
   <body>
-    ./app.py
+    <streamlit-app src="./app.py">
       <app-requirements>
         pandas
         openpyxl
@@ -30,3 +40,4 @@
     </streamlit-app>
   </body>
 </html>
+``
